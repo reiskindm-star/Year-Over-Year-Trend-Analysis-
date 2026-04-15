@@ -1,0 +1,10 @@
+# Replace YOUR-USERNAME with your GitHub username
+# Replace REPO-NAME if you choose a different repository name
+
+cd C:\path\to\force-plate-analysis
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/REPO-NAME.git
+git push -u origin main
